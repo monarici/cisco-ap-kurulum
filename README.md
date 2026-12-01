@@ -19,7 +19,7 @@ Bu proje, fabrika çıkışı **Lightweight (CAPWAP / WLC / MEB FATİH)** modund
 ## Kurulum
 
 ```bash
-git clone <REPO_URL>
+git clone https://github.com/monarici/cisco-ap-kurulum.git
 cd cisco-ap-kurulum
 ./install.sh
 ```
